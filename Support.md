@@ -1,0 +1,1 @@
+Si encuentra algún problema en la aplicación Voz del Evangelio Eterno favor de mandar un correo electrónico a sanchezbenitog@gmail.com. Tema: VDEE-IOS Support. Favor de tomar una foto de la pantalla y describir detalle del problema. 
